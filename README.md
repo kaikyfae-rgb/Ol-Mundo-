@@ -1,2 +1,3 @@
 # Ol-Mundo-
 Este repositório é para praticar o fluxo do GitHub.
+ Me chamo Kaiky, estou iniciando programação, ta muito confuso tudo isso ksksks, estou fazendo esse projeto com ajuda do github mas mesmo assim, está dificil,tem coisas que não está em português, tudo no caso, e quando eu traduzi as coisas mudaram e foi mais dificil de me achar, achar como criar um repositor também, mas é isso, eu ainda vou concluir o curso do Edu e conseguir vários certificados...
